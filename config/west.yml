@@ -2,6 +2,8 @@ manifest:
   remotes:
     - name: zmkfirmware 
       url-base: https://github.com/zmkfirmware
+    - name: meganeprog
+      url-base: https://github.com/meganeprog
     - name: MeowCatpawkittie
       url-base: https://github.com/MeowCatpawkittie
     - name: caksoylar
@@ -10,8 +12,8 @@ manifest:
       url-base: https://github.com/badjeff
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: main
+      remote: meganeprog
+      revision: 160a86ff1b131133756357e3b781c71e79f531a7
       import: app/west.yml
     - name: zmk-pmw3610-driver
       remote: badjeff

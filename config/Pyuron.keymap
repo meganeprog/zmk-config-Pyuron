@@ -10,7 +10,26 @@
 };
 
 / {
-    combos { compatible = "zmk,combos"; };
+    combos {
+        compatible = "zmk,combos";
+        // runtime combo slots (edited via pyuron-config). reserved_0 sets max keys per combo (4).
+        reserved_0: reserved_0 { bindings = <&none>; key-positions = <0 1 2 3>; };
+        reserved_1: reserved_1 { bindings = <&none>; key-positions = <>; };
+        reserved_2: reserved_2 { bindings = <&none>; key-positions = <>; };
+        reserved_3: reserved_3 { bindings = <&none>; key-positions = <>; };
+        reserved_4: reserved_4 { bindings = <&none>; key-positions = <>; };
+        reserved_5: reserved_5 { bindings = <&none>; key-positions = <>; };
+        reserved_6: reserved_6 { bindings = <&none>; key-positions = <>; };
+        reserved_7: reserved_7 { bindings = <&none>; key-positions = <>; };
+        reserved_8: reserved_8 { bindings = <&none>; key-positions = <>; };
+        reserved_9: reserved_9 { bindings = <&none>; key-positions = <>; };
+        reserved_10: reserved_10 { bindings = <&none>; key-positions = <>; };
+        reserved_11: reserved_11 { bindings = <&none>; key-positions = <>; };
+        reserved_12: reserved_12 { bindings = <&none>; key-positions = <>; };
+        reserved_13: reserved_13 { bindings = <&none>; key-positions = <>; };
+        reserved_14: reserved_14 { bindings = <&none>; key-positions = <>; };
+        reserved_15: reserved_15 { bindings = <&none>; key-positions = <>; };
+    };
 
     macros {
         to_layer_0: to_layer_0 {
