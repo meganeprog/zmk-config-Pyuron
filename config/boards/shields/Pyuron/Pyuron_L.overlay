@@ -55,3 +55,6 @@
         force-awake;
     };
 };
+/* XIAO BLE の公式ボード定義で有効な I2C1(P0.04/P0.05)がトラックボールのSPIピンと衝突するため無効化 */
+&i2c1 { status = "disabled"; };
+&spi2 { status = "disabled"; };
