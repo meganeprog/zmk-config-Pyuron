@@ -42,5 +42,6 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: main
+  group-filter: [+optional]
   self:
     path: config
