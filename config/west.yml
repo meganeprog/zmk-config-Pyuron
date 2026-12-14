@@ -15,7 +15,7 @@ manifest:
   projects:
     - name: zmk
       remote: meganeprog
-      revision: 160a86ff1b131133756357e3b781c71e79f531a7
+      revision: 5ca8ce712d29ab77049d14ce43ca55d91981b6a5
       import: app/west.yml
     - name: zmk-driver-paw3222
       remote: sekigon-gonnoc
