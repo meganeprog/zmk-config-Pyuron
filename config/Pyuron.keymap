@@ -100,9 +100,20 @@
         layers = <SCROLL>;
         input-processors = <
             &zip_xy_to_scroll_mapper
+            &zip_scroll_snap
             &zip_scroll_scaler 1 4
         >;
     };
+};
+
+// スクロール方向のスナップ: 入力の最初の数サンプルで縦/横を判定し、その後は一定時間もう一方の軸を無視する
+&zip_scroll_snap {
+    x-threshold = <5 8>;      // |y/x| < 5/8 なら横スクロールに固定
+    y-threshold = <1 1>;      // それ以外は縦スクロールに固定
+    require-n-samples = <6>;  // 判定に使うサンプル数
+    lock-duration-ms = <500>; // 判定後、この時間は方向を固定
+    lock-for-next-n-events = <20>;
+    idle-reset-timeout-ms = <250>; // 手を止めて 250ms で判定をリセット
 };
 
 / {
